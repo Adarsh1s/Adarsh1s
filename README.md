@@ -222,8 +222,8 @@ A college-focused event platform designed to streamline event creation, approval
 <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="#">
-<img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
+<a href="https://adarsh1s.pages.dev/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 </div>
